@@ -1,5 +1,7 @@
 # Souls & Wukong Missable Radar v1.0
 
+> **Download & Support on itch.io ($0 or Donate):** [https://yjynkiaw.itch.io/souls-wukong-missable-radar](https://yjynkiaw.itch.io/souls-wukong-missable-radar)
+
 ![Souls & Wukong Missable Radar v1.0](./poster_en.png)
 
 > **100% Read-Only Local Save Parser | Zero Memory Read | Zero Injection | Zero Game Mods**
@@ -7,6 +9,8 @@
 Never lock yourself out of a secret boss, NPC questline, or trophy on a 60-hour playthrough again. **Souls & Wukong Missable Radar** quietly watches your local save file and flashes a red alert *before* you defeat a point-of-no-return boss with unfinished quests.
 
 ## Download (Free Portable Windows EXE)
+
+- **itch.io Page ($0 or Donate):** [Souls & Wukong Missable Radar v1.0 on itch.io](https://yjynkiaw.itch.io/souls-wukong-missable-radar)
 
 - **Direct Download (v1.0.0):** [Souls_Wukong_Missable_Radar_v1.0.exe](https://github.com/Aa8601213213/souls-wukong-missable-radar/releases/latest)
 - Includes built-in **Demo Sample Saves** (Black Myth: Wukong & Elden Ring) so you can test Red Alerts and Time Rewind immediately even without a local save installed.
