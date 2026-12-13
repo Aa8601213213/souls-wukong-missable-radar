@@ -1,6 +1,9 @@
 # Souls & Wukong Missable Radar v1.0
 
-> **Download & Support on itch.io ($0 or Donate):** [https://yjynkiaw.itch.io/souls-wukong-missable-radar](https://yjynkiaw.itch.io/souls-wukong-missable-radar)
+[![Download Free (Name Your Own Price) on itch.io](https://img.shields.io/badge/Download_on_itch.io-Free_%2F_Name_Your_Own_Price-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://yjynkiaw.itch.io/souls-wukong-missable-radar)
+
+> **Official Download (Free / Name Your Own Price on itch.io):** [https://yjynkiaw.itch.io/souls-wukong-missable-radar](https://yjynkiaw.itch.io/souls-wukong-missable-radar)  
+> Portable Windows build is hosted exclusively on **itch.io** ($0 or optional donation to support development). No GitHub binary attachments.
 
 ![Souls & Wukong Missable Radar v1.0](./poster_en.png)
 
@@ -10,9 +13,8 @@ Never lock yourself out of a secret boss, NPC questline, or trophy on a 60-hour 
 
 ## Download (Free Portable Windows EXE)
 
-- **itch.io Page ($0 or Donate):** [Souls & Wukong Missable Radar v1.0 on itch.io](https://yjynkiaw.itch.io/souls-wukong-missable-radar)
+- **itch.io Page (Free / Name Your Own Price on itch.io):** [Souls & Wukong Missable Radar v1.0 on itch.io](https://yjynkiaw.itch.io/souls-wukong-missable-radar)
 
-- **Direct Download (v1.0.0):** [Souls_Wukong_Missable_Radar_v1.0.exe](https://github.com/Aa8601213213/souls-wukong-missable-radar/releases/latest)
 - Includes built-in **Demo Sample Saves** (Black Myth: Wukong & Elden Ring) so you can test Red Alerts and Time Rewind immediately even without a local save installed.
 
 ## Supported Games
